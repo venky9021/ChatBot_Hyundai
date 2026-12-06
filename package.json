@@ -1,0 +1,15 @@
+{
+  "name": "hyundai-ai-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Hyundai Automotive AI Assistant (MERN + LangChain.js + Gemini + MongoDB Atlas Vector Search)",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm --prefix backend install --omit=dev && npm --prefix frontend install --include=dev && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "seed:brochures": "npm --prefix backend run seed:brochures",
+    "test": "npm --prefix backend test"
+  }
+}
